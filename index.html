@@ -1,84 +1,280 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>8tensor | AI & Cybersecurity, founded by Arindam Roy Choudhary</title>
-  <meta name="description" content="8tensor is a technology company building in AI and cybersecurity, founded by Arindam Roy Choudhary.">
-  <link rel="canonical" href="https://8tensor.com/">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>8tensor | AI company founded by Arindam Roy Choudhary</title>
+<meta name="description" content="8tensor is a future billion dollar company in the AI sector, founded by Arindam Roy Choudhary.">
+<link rel="canonical" href="https://8tensor.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","name":"8tensor","url":"https://8tensor.com","email":"arindamroychoudhary@outlook.com","founder":{"@type":"Person","name":"Arindam Roy Choudhary"}},
+{"@type":"Person","name":"Arindam Roy Choudhary","url":"https://8tensor.com","jobTitle":"Founder","worksFor":{"@type":"Organization","name":"8tensor"}}]}
+</script>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#03050c; --navy:#050b24; --navy2:#08133a; --line:#16234a; --text:#eef2fb; --muted:#8f9bb8; --accent:#7ea6ff; --glow:#4f7cff;
+  --display:"Inter Tight",Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
+body{background:radial-gradient(1100px 600px at 85% 0%,rgba(40,80,210,.20),transparent 60%),radial-gradient(900px 700px at 0% 45%,rgba(30,60,170,.16),transparent 60%),radial-gradient(900px 600px at 100% 85%,rgba(60,40,190,.14),transparent 60%),var(--bg);color:var(--text);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(3,5,12,.82);backdrop-filter:blur(14px);z-index:10}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.mk{height:1.5em;width:1em;fill:none;stroke:currentColor;stroke-width:4.6;stroke-linecap:round;stroke-linejoin:round;overflow:visible;vertical-align:-.3em}
 
-  <!-- Social previews -->
-  <meta property="og:title" content="8tensor">
-  <meta property="og:description" content="AI and cybersecurity, founded by Arindam Roy Choudhary.">
-  <meta property="og:url" content="https://8tensor.com/">
-  <meta property="og:type" content="website">
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;justify-content:space-between;align-items:center;height:72px;padding:0 max(6vw,20px);background:rgba(3,5,12,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{font-family:var(--display);font-weight:700;font-size:1.3rem;letter-spacing:-.02em;display:flex;align-items:center}
+.logo .mk{margin-right:.04em;color:var(--accent)}
+nav{display:flex;gap:32px}
+nav a{font-size:.9rem;color:var(--muted);transition:color .2s}
+nav a:hover{color:var(--text)}
 
-  <!-- Structured data: tells Google who/what this is -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "name": "8tensor",
-        "url": "https://8tensor.com",
-        "founder": { "@type": "Person", "name": "Arindam Roy Choudhary" }
-      },
-      {
-        "@type": "Person",
-        "name": "Arindam Roy Choudhary",
-        "url": "https://8tensor.com",
-        "jobTitle": "Founder",
-        "worksFor": { "@type": "Organization", "name": "8tensor" }
-      }
-    ]
-  }
-  </script>
+.hero{position:relative;min-height:calc(100svh - 72px);display:grid;place-items:center;text-align:center;padding:80px max(6vw,20px);overflow:hidden}
+#sky{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 45% 38% at 50% 50%,rgba(3,5,12,.55),transparent 100%),linear-gradient(180deg,transparent 70%,var(--bg));pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:900px;animation:rise 1.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(2.6rem,7.5vw,5.8rem);line-height:1.1;padding-bottom:.14em;letter-spacing:-.04em;background:linear-gradient(180deg,#fff 25%,#8fb0ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin:20px auto 0;max-width:560px;font-size:clamp(1.05rem,2vw,1.3rem);color:#b4c0dc}
+.by{margin-top:32px;font-size:.95rem}
+.by span{color:var(--muted)}
+.cta{display:inline-block;margin-top:36px;padding:14px 30px;border-radius:999px;background:linear-gradient(135deg,#8fb0ff,#4f7cff);color:#030614;font-weight:500;font-size:.95rem;box-shadow:0 0 40px rgba(79,124,255,.45);transition:transform .2s,box-shadow .2s}
+.cta:hover{transform:scale(1.04);box-shadow:0 0 60px rgba(79,124,255,.7)}
+
+.div{display:flex;align-items:center;gap:20px;max-width:1120px;margin:auto;padding:0 max(6vw,20px);color:var(--accent)}
+.div i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.div .mk{height:2em}
+
+section.block{max-width:1120px;margin:auto;padding:110px max(6vw,20px)}
+h2{font-family:var(--display);font-weight:600;font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.1;padding-bottom:.08em;letter-spacing:-.03em;max-width:780px;background:linear-gradient(180deg,#fff 40%,#9db8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{margin-top:22px;max-width:560px;color:var(--muted);font-size:1.1rem}
+
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}
+.emblem{position:relative;justify-self:center;width:min(300px,70vw);aspect-ratio:2/3}
+.emblem::before{content:"";position:absolute;inset:-20%;background:radial-gradient(closest-side,rgba(79,124,255,.35),transparent);filter:blur(10px)}
+.emblem svg{position:relative;width:100%;height:100%;overflow:visible}
+.emblem .base{fill:none;stroke:url(#gr);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:100}
+.emblem.on .base{animation:draw 3.2s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.emblem .ghost{fill:none;stroke:rgba(126,166,255,.18);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.emblem circle{fill:#fff;filter:drop-shadow(0 0 5px #7ea6ff) drop-shadow(0 0 12px #4f7cff)}
+
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:60px}
+.card{position:relative;background:linear-gradient(160deg,var(--navy2),var(--navy) 60%,#040818);border:1px solid var(--line);border-radius:24px;padding:36px;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;transition:border-color .3s}
+.card:hover{border-color:#34508f}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--x,50%) var(--y,0%),rgba(126,166,255,.16),transparent 60%);opacity:0;transition:opacity .3s}
+.card:hover::before{opacity:1}
+
+.card h3{font-family:var(--display);font-weight:600;font-size:1.5rem;letter-spacing:-.02em;position:relative}
+.card p{margin-top:10px;color:var(--muted);max-width:420px;position:relative}
+.c1{grid-column:span 4}.c2,.c3{grid-column:span 2}.c4{grid-column:span 4}
+
+.fcard{border:1px solid transparent;border-radius:32px;padding:clamp(28px,5vw,64px);background:linear-gradient(160deg,#081334,#040818) padding-box,conic-gradient(from var(--a),rgba(126,166,255,.05),#5b8cff,rgba(126,166,255,.05) 35%) border-box;animation:spin 8s linear infinite;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+@keyframes spin{to{--a:360deg}}
+.name{font-family:var(--display);font-weight:600;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.05;letter-spacing:-.035em}
+.role{margin-top:14px;color:var(--accent)}
+.bio{color:#b4c0dc;font-size:1.08rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:.88rem;background:rgba(79,124,255,.08);color:#cdd8f2}
+
+.contact{text-align:center}
+.contact h2,.contact .sub{margin-left:auto;margin-right:auto}
+.reach{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;margin-top:40px}
+.reach a{padding:18px 30px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(160deg,var(--navy2),var(--navy));font-family:var(--display);font-size:1.15rem;transition:border-color .2s,box-shadow .2s}
+.reach a:hover{border-color:#4f7cff;box-shadow:0 0 36px rgba(79,124,255,.3)}
+.reach small{display:block;color:var(--muted);font-family:var(--body);font-size:.78rem}
+footer{padding:36px max(6vw,20px);border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;color:var(--muted);font-size:.85rem}
+footer .mk{color:var(--accent)}
+
+@media(max-width:760px){
+  nav{gap:16px}
+  .about,.fcard{grid-template-columns:1fr;gap:32px}
+  .bento{grid-template-columns:1fr}
+  .c1,.c2,.c3,.c4{grid-column:auto}
+  section.block{padding-top:80px;padding-bottom:80px}
+}
+@media(prefers-reduced-motion:reduce){.hero-inner,.fcard{animation:none}.emblem .base{stroke-dashoffset:0;animation:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <header>
-    <span class="logo">8tensor</span>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#focus">Focus</a>
-      <a href="#founder">Founder</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <path id="p8" pathLength="100" d="M28 12C28 5 12 5 12 13C12 22 30 30 30 44C30 54 10 54 10 44C10 34 28 22 28 12Z"/>
+  <linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe0ff"/><stop offset="1" stop-color="#4f7cff"/></linearGradient>
+</defs></svg>
 
-  <main>
-    <section class="hero">
-      <h1>Building the next generation of AI and security.</h1>
-      <p>8tensor is a technology company in its earliest stage, founded by Arindam Roy Choudhary.</p>
-      <a class="btn" href="#contact">Get in touch</a>
-    </section>
+<header>
+  <a class="logo" href="#top" aria-label="8tensor home"><svg class="mk" viewBox="0 0 40 60"><use href="#p8"/></svg>tensor</a>
+  <nav><a href="#about">About</a><a href="#focus">Focus</a><a href="#founder">Founder</a><a href="#contact">Contact</a></nav>
+</header>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>Write 2 to 3 sentences on your mission and why you started 8tensor.</p>
-    </section>
+<main id="top">
+  <section class="hero">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <h1>Intelligence, built at scale.</h1>
+      <p class="lead">8tensor is being built to become a billion dollar company in the AI sector.</p>
+      <p class="by"><span>Founded by</span> Arindam Roy Choudhary</p>
+      <a class="cta" href="#contact">Get in touch</a>
+    </div>
+  </section>
 
-    <section id="focus">
-      <h2>Focus areas</h2>
-      <div class="grid">
-        <div class="card"><h3>Artificial Intelligence</h3><p>One line on what you want to build.</p></div>
-        <div class="card"><h3>Cybersecurity</h3><p>One line on what you want to build.</p></div>
-        <div class="card"><h3>Research</h3><p>One line on what you are exploring.</p></div>
+  <div class="div"><i></i><svg class="mk" viewBox="0 0 40 60"><use href="#p8"/></svg><i></i></div>
+
+  <section class="block about" id="about">
+    <div>
+      <h2>A company in its earliest stage, with a long view.</h2>
+      <p class="sub">This is the starting point for 8tensor: a future billion dollar company in the AI sector, founded and led by Arindam Roy Choudhary.</p>
+    </div>
+    <div class="emblem" id="emblem">
+      <svg viewBox="0 0 40 60" aria-hidden="true">
+        <use class="ghost" href="#p8"/>
+        <use class="base" href="#p8"/>
+        <circle r="1.7"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#p8"/></animateMotion></circle>
+        <circle r="1.1" opacity=".7"><animateMotion dur="7s" begin="-3.5s" repeatCount="indefinite"><mpath href="#p8"/></animateMotion></circle>
+      </svg>
+    </div>
+  </section>
+
+  <section class="block" id="focus" style="padding-top:0">
+    <h2>Where we are headed.</h2>
+    <div class="bento">
+      <div class="card c1"><h3>Artificial intelligence</h3><p>Systems that learn, reason and help people do more than they could alone.</p></div>
+      <div class="card c2"><h3>Research</h3><p>Exploring ideas early, before they become products.</p></div>
+      <div class="card c3"><h3>Trust</h3><p>Technology that is secure and dependable by design.</p></div>
+      <div class="card c4"><h3>Products</h3><p>Real tools for real problems. The first ones are still being designed.</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="founder" style="padding-top:0">
+    <div class="fcard">
+      <div>
+        <div class="name">Arindam<br>Roy Choudhary</div>
+        <p class="role">Founder, 8tensor</p>
       </div>
-    </section>
+      <div>
+        <p class="bio">A Manipal University Jaipur student with a keen interest in AI and technology, building 8tensor into a billion dollar company. Away from the screen, Arindam is a football player and a boxer, and follows trading and investing closely.</p>
+        <div class="chips"><span>AI and technology</span><span>Football</span><span>Boxing</span><span>Trading and investing</span></div>
+      </div>
+    </div>
+  </section>
 
-    <section id="founder">
-      <h2>Founder</h2>
-      <p><strong>Arindam Roy Choudhary</strong> is the founder of 8tensor. Add a short bio here.</p>
-    </section>
+  <section class="block contact" id="contact" style="padding-top:20px">
+    <h2>Let’s talk.</h2>
+    <p class="sub">For partnerships, ideas or introductions, reach out directly.</p>
+    <div class="reach">
+      <a href="tel:+919731041112"><small>Phone</small>+91-9731041112</a>
+      <a href="mailto:arindamroychoudhary@outlook.com"><small>Email</small>arindamroychoudhary@outlook.com</a>
+    </div>
+  </section>
+</main>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p><a href="mailto:you@8tensor.com">you@8tensor.com</a></p>
-    </section>
-  </main>
+<footer>
+  <span><svg class="mk" viewBox="0 0 40 60"><use href="#p8"/></svg> © 2026 8tensor. Founded by Arindam Roy Choudhary.</span>
+  <span>8tensor.com</span>
+</footer>
 
-  <footer>© 2026 8tensor. Founded by Arindam Roy Choudhary.</footer>
+<script>
+(function(){
+  var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Emblem: draw the logo once when scrolled into view
+  var em=document.getElementById('emblem');
+  if(still){em.classList.add('on');em.querySelector('svg').pauseAnimations&&em.querySelector('svg').pauseAnimations();}
+  else new IntersectionObserver(function(e,o){if(e[0].isIntersecting){em.classList.add('on');o.disconnect();}},{threshold:.3}).observe(em);
+  // Card spotlight
+  document.querySelectorAll('.card').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--x',e.clientX-r.left+'px');el.style.setProperty('--y',e.clientY-r.top+'px');});});
+
+  // Galaxy hero
+  var c=document.getElementById('sky'),x=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2),W,H,S,off,bg=[];
+  var SQ=.42,TILT=-.32;
+  function g(){return (Math.random()+Math.random()+Math.random()-1.5)/1.5}
+  function build(){
+    S=innerWidth<700?640:960;off=document.createElement('canvas');off.width=off.height=S;
+    var o=off.getContext('2d'),R=S/2,n=innerWidth<700?4500:9000,i;
+    o.translate(R,R);o.globalCompositeOperation='lighter';
+    // arm haze
+    for(i=0;i<140;i++){
+      var r=R*(.12+.85*Math.random()),th=2.3*Math.log(r/(R*.08))+(i%2)*Math.PI+g()*.25,px=r*Math.cos(th),py=r*Math.sin(th),rad=30+Math.random()*70;
+      var gr=o.createRadialGradient(px,py,0,px,py,rad);
+      var blue=Math.random()<.8;
+      gr.addColorStop(0,blue?'rgba(90,130,255,.07)':'rgba(255,120,190,.05)');gr.addColorStop(1,'rgba(0,0,0,0)');
+      o.fillStyle=gr;o.fillRect(px-rad,py-rad,rad*2,rad*2);
+    }
+    // stars along arms
+    for(i=0;i<n;i++){
+      var rr=R*Math.pow(Math.random(),.62)*.97,arm=i%2,t=2.3*Math.log(Math.max(rr,8)/(R*.08))+arm*Math.PI+g()*(.18+rr/R*.5);
+      var sx=rr*Math.cos(t)+g()*5,sy=rr*Math.sin(t)+g()*5,f=rr/R,col;
+      if(f<.18)col='255,224,170';else if(f<.5)col=Math.random()<.5?'235,240,255':'190,210,255';else col=Math.random()<.12?'255,170,210':'150,185,255';
+      o.fillStyle='rgba('+col+','+(.35+Math.random()*.6)+')';
+      var s=Math.random()<.04?2:1;o.fillRect(sx,sy,s,s);
+    }
+    // bulge
+    for(i=0;i<2200;i++){var bx=g()*R*.2,by=g()*R*.14;o.fillStyle='rgba(255,226,180,'+(.2+Math.random()*.6)+')';o.fillRect(bx,by,1,1);}
+    // dust lanes
+    o.globalCompositeOperation='source-over';
+    for(i=0;i<90;i++){
+      var dr=R*(.15+.7*Math.random()),dt=2.3*Math.log(dr/(R*.08))+(i%2)*Math.PI-.14,dx=dr*Math.cos(dt),dy=dr*Math.sin(dt),q=18+Math.random()*30,dg=o.createRadialGradient(dx,dy,0,dx,dy,q);
+      dg.addColorStop(0,'rgba(2,4,12,.16)');dg.addColorStop(1,'rgba(2,4,12,0)');o.fillStyle=dg;o.fillRect(dx-q,dy-q,q*2,q*2);
+    }
+    // core glow
+    o.globalCompositeOperation='lighter';
+    var cg=o.createRadialGradient(0,0,0,0,0,R*.3);
+    cg.addColorStop(0,'rgba(255,240,210,.95)');cg.addColorStop(.25,'rgba(255,200,130,.45)');cg.addColorStop(1,'rgba(255,170,90,0)');
+    o.fillStyle=cg;o.fillRect(-R*.3,-R*.3,R*.6,R*.6);
+  }
+  function size(){
+    var r=c.getBoundingClientRect();W=r.width;H=r.height;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    bg=[];for(var i=0;i<Math.round(W*H/5000);i++)bg.push([Math.random()*W,Math.random()*H,Math.random()*1.1+.2,Math.random()*.6+.2]);
+  }
+  var P=[{o:.36,s:.9,r:6,t:'rock'},{o:.52,s:.6,r:8,t:'earth',atm:'#6fb0ff'},{o:.7,s:.4,r:12,t:'gas',ring:1,atm:'#f0d9a0'},{o:.88,s:.28,r:9,t:'ice',atm:'#7fa8ff'},{o:1.04,s:.2,r:13,t:'jup',atm:'#e0b890'}];
+  function rnd(a,b){return a+Math.random()*(b-a)}
+  function sprite(p){
+    var R=Math.round(p.r*5),n=R*2,tx=document.createElement('canvas'),o,i,pal;
+    tx.width=tx.height=n;o=tx.getContext('2d');o.translate(R,R);o.beginPath();o.arc(0,0,R,0,6.283);o.clip();
+    function blob(col,cnt,a,b,s0,s1){for(var j=0;j<cnt;j++){o.fillStyle=col[(Math.random()*col.length)|0].replace('A',rnd(a,b).toFixed(2));o.beginPath();o.ellipse(rnd(-R,R),rnd(-R,R),rnd(R*s0,R*s1),rnd(R*s0,R*s1)*.6,rnd(0,3),0,6.283);o.fill();}}
+    if(p.t=='rock'){o.fillStyle='#a9633d';o.fillRect(-R,-R,n,n);blob(['rgba(55,22,10,A)','rgba(235,165,115,A)'],220,.1,.3,.04,.26);o.fillStyle='rgba(255,255,255,.75)';o.beginPath();o.ellipse(0,-R*.98,R*.45,R*.16,0,0,6.283);o.fill();}
+    else if(p.t=='earth'){o.fillStyle='#1c4c96';o.fillRect(-R,-R,n,n);blob(['rgba(60,120,60,A)','rgba(130,110,70,A)','rgba(80,140,70,A)'],90,.6,.9,.1,.4);blob(['rgba(255,255,255,A)'],70,.15,.4,.1,.5);}
+    else{
+      pal={gas:['#e7d2a0','#caa66a','#f1e3bd','#b98a50','#d9bd8a'],ice:['#4e7fe0','#6f9bf0','#3f69c4','#86b0ff','#5a86e6'],jup:['#c9a27a','#e8d4b8','#a9704a','#d8b890','#8f5a3a','#f0e2cc']}[p.t];
+      var gr=o.createLinearGradient(0,-R,0,R);for(i=0;i<=16;i++)gr.addColorStop(i/16,pal[(Math.random()*pal.length)|0]);o.fillStyle=gr;o.fillRect(-R,-R,n,n);
+      for(i=0;i<40;i++){o.fillStyle='rgba(255,255,255,'+rnd(.03,.1)+')';o.fillRect(-R,rnd(-R,R),n,rnd(1,R*.06));}
+      if(p.t=='jup'){o.fillStyle='rgba(165,65,35,.8)';o.beginPath();o.ellipse(R*.2,R*.3,R*.22,R*.11,0,0,6.283);o.fill();}
+    }
+    var sh=document.createElement('canvas');sh.width=sh.height=n;var q=sh.getContext('2d');q.translate(R,R);q.beginPath();q.arc(0,0,R,0,6.283);q.clip();
+    var g1=q.createRadialGradient(-R*.5,0,R*.15,-R*.5,0,R*1.9);g1.addColorStop(0,'rgba(1,3,12,0)');g1.addColorStop(.5,'rgba(1,3,12,.25)');g1.addColorStop(.78,'rgba(1,3,12,.82)');g1.addColorStop(1,'rgba(1,3,12,.95)');q.fillStyle=g1;q.fillRect(-R,-R,n,n);
+    var g2=q.createRadialGradient(0,0,R*.62,0,0,R);g2.addColorStop(0,'rgba(0,0,10,0)');g2.addColorStop(1,'rgba(0,0,10,.5)');q.fillStyle=g2;q.fillRect(-R,-R,n,n);
+    return{tex:tx,sh:sh};
+  }
+  function ring(px,py,r,a0,a1){[[1.6,.25],[1.85,.45],[2.1,.35],[2.35,.2]].forEach(function(k){x.strokeStyle='rgba(224,198,152,'+k[1]+')';x.lineWidth=r*.2;x.beginPath();x.ellipse(px,py,r*k[0],r*k[0]*.3,-.35,a0,a1);x.stroke();});}
+  function draw(t){
+    x.clearRect(0,0,W,H);
+    bg.forEach(function(s){x.fillStyle='rgba(200,215,255,'+s[3]+')';x.fillRect(s[0],s[1],s[2],s[2]);});
+    var D=Math.min(W*1.05,H*1.55,1150),cx=W/2,cy=H/2,spin=0,u=Math.max(.7,Math.min(1.2,D/950));
+    x.save();x.translate(cx,cy);x.rotate(TILT);x.save();x.scale(1,SQ);x.rotate(spin);x.drawImage(off,-D/2,-D/2,D,D);x.restore();
+    // orbits and planets (same tilted plane)
+    P.forEach(function(p,i){
+      var a=D/2*p.o,b=a*SQ;
+      x.strokeStyle='rgba(150,185,255,.13)';x.lineWidth=1;x.beginPath();x.ellipse(0,0,a,b,0,0,6.283);x.stroke();
+      var ang=t*.00006*p.s+i*1.7,px=a*Math.cos(ang),py=b*Math.sin(ang),r=p.r*u;if(!p.sp)p.sp=sprite(p);if(p.ring)ring(px,py,r,Math.PI,6.283);
+      
+      
+      x.shadowColor=p.atm||'rgba(0,0,0,0)';x.shadowBlur=p.atm?9:0;x.drawImage(p.sp.tex,px-r,py-r,2*r,2*r);x.shadowBlur=0;x.save();x.translate(px,py);x.rotate(Math.atan2(py,px));x.drawImage(p.sp.sh,-r,-r,2*r,2*r);x.restore();if(p.ring)ring(px,py,r,0,Math.PI);
+    });
+    x.restore();
+    if(!still)requestAnimationFrame(draw);
+  }
+  build();size();requestAnimationFrame(draw);
+  var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){size();if(still)draw(0);},150);});
+  if(still)draw(0);
+})();
+</script>
 </body>
 </html>
